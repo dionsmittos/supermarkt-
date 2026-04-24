@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Supermarkt",
+    "slug": "supermarkt-prijsvergelijker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0072CE"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.supermarkt.prijsvergelijker",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Gebruik de camera om barcodes te scannen.",
+        "NSLocationWhenInUseUsageDescription": "Gebruik je locatie om nabijgelegen supermarkten te tonen.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Gebruik je locatie om nabijgelegen supermarkten te tonen."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0072CE"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE"
+      ],
+      "package": "com.supermarkt.prijsvergelijker"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Gebruik de camera om barcodes te scannen."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Gebruik je locatie om nabijgelegen supermarkten te tonen."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#0072CE"
+        }
+      ]
+    ],
+    "scheme": "supermarkt",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

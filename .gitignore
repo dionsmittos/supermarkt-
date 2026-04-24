@@ -1,0 +1,17 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/supermarkt.db
+backend/.env
+
+# Node
+web/node_modules/
+mobile/node_modules/
+web/dist/
+package-lock.json
+
+# Misc
+.DS_Store
+*.log
